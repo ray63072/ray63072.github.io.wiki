@@ -8,16 +8,24 @@ This is a diary of my learning process. I have few goals aside from mathematics:
 
 Computation speed: 
 * A year: 3*10^7 sec
+* Number of Electrons in universe: 10^90
 * Life of universe: 1.4*10^10 years=4.2*10^17 sec
 
 * Titan: 10^15/sec
 
+* Square a k-digit number n: k^2=(log_10n)^2 
+* Factor a number n: n^1/2
+
 Key space:
+* Primes: 4*10^97 primes less than 10^100
 * Simple substitution: 26!~4*10^26
 * DES: 2^56~7.2*10^16
+* AES: 2^256~
+
+
 
 ## Applied Cryptanalysis: Breaking Ciphers in the Real World (M. Stamp\ R. Low)
-1. Classic Ciphers: Statistical attack\ Index of Coincidence 
+1. Classic Ciphers: Statistical\frequency attack (to substitution and Vigenere ciphers), Index of Coincidence, and birthday attacks (to discrete logs). 
 2. German Enigma: Analyse the key space
 
 ## Introdution to Cryptography with Coding Theory (2nd Ed. W. Trappe\ L. Washington)
