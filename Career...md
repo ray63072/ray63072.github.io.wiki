@@ -15,19 +15,12 @@ Here are some working projects:
    * Geometry inspired by balanced line bundles.
    * Rationality 
    * K-stability   
-
 2. Anti-nef abundance. 
-
 3. Problems in WCI.
-
 4. Generalized BG inequality. 
-
 5. Noether inequality.  
-
 6. Foliations 
-
 7. Hoschild homology
-
 8. Birational geometry
 
 # My Own Theory
