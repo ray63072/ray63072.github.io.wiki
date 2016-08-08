@@ -35,5 +35,10 @@ Key space:
    * AES: Originally named Rijndael, 1998, Block/Key=128/128,192,256 bits
 
 # Cryptology in Taiwan
-[Father at TW](http://www.fcu.edu.tw/wSite/ct?xItem=191601&ctNode=41600&mp=1)
-[姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104)
+[張真誠](http://www.fcu.edu.tw/wSite/ct?xItem=191601&ctNode=41600&mp=1)台灣密碼學之父
+
+[姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104):演算法分析、計算理論、密碼學、量子運算
+
+[蕭旭君 (Hsu-Chun Hsiao)](http://www.csie.ntu.edu.tw/~hchsiao/):網路安全、應用密碼學、高可得性之未來網路(Network security, anonymity and privacy, and applied cryptography)
+
+[鄭振牟 Chen-Mou (Doug) Cheng](http://www.ee.ntu.edu.tw/profile?id=754):密碼硬體暨嵌入式系統
