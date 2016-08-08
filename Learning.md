@@ -33,3 +33,6 @@ Key space:
    * Public key methods are used only for small amounts of data due to computational cost. 
    * DES: IBM, 1975, Block/Key=64/56 bits, 2^56~7.2*10^16 
    * AES: Originally named Rijndael, 1998, Block/Key=128/128,192,256 bits
+
+# Cryptology in Taiwan
+[Father at TW](http://www.fcu.edu.tw/wSite/ct?xItem=191601&ctNode=41600&mp=1)
