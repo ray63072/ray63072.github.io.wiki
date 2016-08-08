@@ -39,7 +39,7 @@ Key space:
 
 [楊一帆(Yi-Fan Yang)](http://www.math.nctu.edu.tw/faculty/faculty_content.php?S_ID=30&SC_ID=1), NCTU: 數論與密碼學
 
-[張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php),FCU, NTHU: 台灣密碼學之父, 密碼與網路安全
+[張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php), FCU\NTHU: 台灣密碼學之父, 密碼與網路安全
 
 [姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104), NTU-CS: 演算法分析、計算理論、密碼學、量子運算
 
