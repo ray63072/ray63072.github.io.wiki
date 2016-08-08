@@ -41,17 +41,17 @@ Key space:
 
 [張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php),FCU, NTHU: 台灣密碼學之父, 密碼與網路安全
 
-[姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104),NTU-CS: 演算法分析、計算理論、密碼學、量子運算
+[姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104), NTU-CS: 演算法分析、計算理論、密碼學、量子運算
 
-[蕭旭君 (Hsu-Chun Hsiao)](http://www.csie.ntu.edu.tw/~hchsiao/),NTU-CS: 網路安全、應用密碼學、高可得性之未來網路(Network security, anonymity and privacy, and applied cryptography)
+[蕭旭君 (Hsu-Chun Hsiao)](http://www.csie.ntu.edu.tw/~hchsiao/), NTU-CS: 網路安全、應用密碼學、高可得性之未來網路(Network security, anonymity and privacy, and applied cryptography)
 
 [鄭振牟 Chen-Mou (Doug) Cheng](http://www.ee.ntu.edu.tw/profile?id=754), NTU-EE: 密碼硬體暨嵌入式系統
 
-[吳宗成(Tzong-Chen Wu)](http://security.cs.ntust.edu.tw),NTUST-CS: 電腦密碼學與資訊安全、資料庫設計、資料工程
+[吳宗成(Tzong-Chen Wu)](http://security.cs.ntust.edu.tw), NTUST-CS: 電腦密碼學與資訊安全、資料庫設計、資料工程
 
-[許富皓(Fu-Hau Hsu)](http://staff.csie.ncu.edu.tw/hsufh/),NCU: System security, web security, network security, and cellular phone security
+[許富皓(Fu-Hau Hsu)](http://staff.csie.ncu.edu.tw/hsufh/), NCU: System security, web security, network security, and cellular phone security
 
-[左瑞麟(Raylin Tso)](http://www.cs.nccu.edu.tw/~raylin/index.htm),NCCU: 密碼學、資訊安全、網路安全
+[左瑞麟(Raylin Tso)](http://www.cs.nccu.edu.tw/~raylin/index.htm), NCCU: 密碼學、資訊安全、網路安全
 
 [張隆紋(Long-Wen Chang)](http://www.cs.nthu.edu.tw/~lchang/), NTHU-CS: 量子計算、量子密碼學、量子演算法 
 
@@ -61,7 +61,7 @@ Key space:
 
 [官大智(D. J. Guan)](http://guan.cse.nsysu.edu.tw), NSYSU: 演算法，組合數學，密碼學
 
-[范俊逸](http://www.cse.nsysu.edu.tw/chinese/person.htm),NSYSU: 電子付款、應用密碼、安全工程、電子商務
+[范俊逸](http://www.cse.nsysu.edu.tw/chinese/person.htm), NSYSU: 電子付款、應用密碼、安全工程、電子商務
 
 [王旭正(Shiun-Jeng Wang)](https://sites.google.com/site/iccltogether/), CPU-IM: Information Security, 資訊密碼暨決策管理實驗室(ICCL)
 
