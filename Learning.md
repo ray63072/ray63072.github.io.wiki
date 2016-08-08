@@ -41,6 +41,10 @@ Key space:
 
 [沈淵源(Yuan-Yuan Shen)](http://web.thu.edu.tw/billshen/www/), THU: 代數、數論、密碼學
 
+[賴溪松](http://office.ee.ncku.edu.tw/nckueechinese/professor/T304-laihcs/T0000000c.htm), NCKU: 密碼學、資訊安全、改錯碼、通訊系統
+
+[曾育民(Y.M. Tseng)](https://cc2.ncue.edu.tw/~ymtseng/), NCUE: 密碼學、資訊科學
+
 [張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php), FCU\NTHU: 台灣密碼學之父, 密碼與網路安全
 
 [姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104), NTU-CS: 演算法分析、計算理論、密碼學、量子運算
@@ -67,6 +71,11 @@ Key space:
 
 [王旭正(Shiun-Jeng Wang)](https://sites.google.com/site/iccltogether/), CPU-IM: Information Security、資訊密碼暨決策管理實驗室(ICCL)
 
+[張克章](http://im.cgu.edu.tw/files/15-1055-7576,c3985-1.php?Lang=zh-tw), CGU: 資訊安全政策、應用密碼學、電子商務、資訊管理, 網路安全與應用實驗室
+
+[許建隆](http://im.cgu.edu.tw/files/15-1055-7571,c3985-1.php?Lang=zh-tw), CGU: 智慧家庭、行動商務、電腦與通訊安全、資訊安全、應用密碼學、健康照護、數位版權管理、自動辨識技術、數位鑑識, 行動商務系統實驗室(Lab. of Ubiquitous Security and Applications)
+
+[蘇品長](http://www.ndmc.ndu.edu.tw/mediafile/954005/fdownload/27/14/2015-6-3-9-4-38-14-nf1.pdf), NDU: 
 
 [課程三：密碼學](http://www.math.sinica.edu.tw/www/student/student.jsp?CAT=Mg==), Sinica:
 
