@@ -11,3 +11,7 @@ This is a diary of my learning process. I have few goals aside from mathematics:
 2. German Enigma: Analyse the key space
 
 ## Introdution to Cryptography with Coding Theory (2nd Ed. W. Trappe\ L. Washington)
+1. Chapter 1: Secure Communication
+   * Public key methods are used only for small amounts of data due to computational cost. 
+   * DES: IBM, 1975, Block/Key=64/56 bits, 2^56~7.2\times 10^16 
+   * AES: Originally named Rijndael, 1998, Block/Key=128/128,192,256 bits
