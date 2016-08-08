@@ -35,7 +35,11 @@ Key space:
    * AES: Originally named Rijndael, 1998, Block/Key=128/128,192,256 bits
 
 # Cryptology in Taiwan
-[張真誠](http://www.fcu.edu.tw/wSite/ct?xItem=191601&ctNode=41600&mp=1),FCU: 台灣密碼學之父
+[陳君明](http://www.math.ntu.edu.tw/people/bio.php?PID=67), NTU: 密碼學
+
+[楊一帆(Yi-Fan Yang)](http://www.math.nctu.edu.tw/faculty/faculty_content.php?S_ID=30&SC_ID=1), NCTU: 數論與密碼學
+
+[張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php),FCU, NTHU: 台灣密碼學之父, 密碼與網路安全
 
 [姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104),NTU-CS: 演算法分析、計算理論、密碼學、量子運算
 
@@ -49,4 +53,21 @@ Key space:
 
 [左瑞麟(Raylin Tso)](http://www.cs.nccu.edu.tw/~raylin/index.htm),NCCU: 密碼學、資訊安全、網路安全
 
+[張隆紋(Long-Wen Chang)](http://www.cs.nthu.edu.tw/~lchang/), NTHU-CS: 量子計算、量子密碼學、量子演算法 
+
+[孫宏民](http://www.cs.nthu.edu.tw/people/faculty/faculty_all.html), NTHU-CS: 資訊安全、密碼學、網路安全、資料壓縮 
+
+[黃稚存(Chih-Tsun Huang)](http://nthucad.cs.nthu.edu.tw/~cthuang/), NTHU-CS: 密碼晶片系統設計、矽智財與晶片
+
+[官大智(D. J. Guan)](http://guan.cse.nsysu.edu.tw), NSYSU: 演算法，組合數學，密碼學
+
+[范俊逸](http://www.cse.nsysu.edu.tw/chinese/person.htm),NSYSU: 電子付款、應用密碼、安全工程、電子商務
+
+[王旭正(Shiun-Jeng Wang)](https://sites.google.com/site/iccltogether/), CPU-IM: Information Security, 資訊密碼暨決策管理實驗室(ICCL)
+
+[課程三：密碼學](http://www.math.sinica.edu.tw/www/student/student.jsp?CAT=Mg==), Sinica:
+
 [第26屆全國資安會議-亞洲大學](https://confsysts.ccs.asia.edu.tw/cisc2016/index)
+
+# 科普書
+[認識密碼學的第一本書](http://www.books.com.tw/products/0010666250)
