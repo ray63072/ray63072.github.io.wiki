@@ -39,6 +39,8 @@ Key space:
 
 [楊一帆(Yi-Fan Yang)](http://www.math.nctu.edu.tw/faculty/faculty_content.php?S_ID=30&SC_ID=1), NCTU: 數論與密碼學
 
+[沈淵源(Yuan-Yuan Shen)](http://web.thu.edu.tw/billshen/www/), THU: 代數、數論、密碼學
+
 [張真誠](http://msn.iecs.fcu.edu.tw/~ccc/index.php), FCU\NTHU: 台灣密碼學之父, 密碼與網路安全
 
 [姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104), NTU-CS: 演算法分析、計算理論、密碼學、量子運算
@@ -49,7 +51,7 @@ Key space:
 
 [吳宗成(Tzong-Chen Wu)](http://security.cs.ntust.edu.tw), NTUST-CS: 電腦密碼學與資訊安全、資料庫設計、資料工程
 
-[許富皓(Fu-Hau Hsu)](http://staff.csie.ncu.edu.tw/hsufh/), NCU: System security, web security, network security, and cellular phone security
+[許富皓(Fu-Hau Hsu)](http://staff.csie.ncu.edu.tw/hsufh/), NCU: System security、web security、network security、 cellular phone security
 
 [左瑞麟(Raylin Tso)](http://www.cs.nccu.edu.tw/~raylin/index.htm), NCCU: 密碼學、資訊安全、網路安全
 
@@ -59,11 +61,12 @@ Key space:
 
 [黃稚存(Chih-Tsun Huang)](http://nthucad.cs.nthu.edu.tw/~cthuang/), NTHU-CS: 密碼晶片系統設計、矽智財與晶片
 
-[官大智(D. J. Guan)](http://guan.cse.nsysu.edu.tw), NSYSU: 演算法，組合數學，密碼學
+[官大智(D. J. Guan)](http://guan.cse.nsysu.edu.tw), NSYSU: 演算法、組合數學、密碼學
 
 [范俊逸](http://www.cse.nsysu.edu.tw/chinese/person.htm), NSYSU: 電子付款、應用密碼、安全工程、電子商務
 
-[王旭正(Shiun-Jeng Wang)](https://sites.google.com/site/iccltogether/), CPU-IM: Information Security, 資訊密碼暨決策管理實驗室(ICCL)
+[王旭正(Shiun-Jeng Wang)](https://sites.google.com/site/iccltogether/), CPU-IM: Information Security、資訊密碼暨決策管理實驗室(ICCL)
+
 
 [課程三：密碼學](http://www.math.sinica.edu.tw/www/student/student.jsp?CAT=Mg==), Sinica:
 
