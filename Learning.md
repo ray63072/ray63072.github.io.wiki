@@ -36,3 +36,4 @@ Key space:
 
 # Cryptology in Taiwan
 [Father at TW](http://www.fcu.edu.tw/wSite/ct?xItem=191601&ctNode=41600&mp=1)
+[姚期智 (CC Yao)](https://www.csie.ntu.edu.tw/people/bio.php?PID=104)
