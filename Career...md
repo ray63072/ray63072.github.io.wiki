@@ -10,16 +10,24 @@ Through tackling problems, old or new, I expect to learn classic perspectives as
 There are two trends I am focusing on in this category: explicit geometry of threefolds, and theory of derived categories.
 
 Here are some working projects: 
+
 1. Fano varieties: 
-   1.1 Geometry inspired by balanced line bundles.
-   1.2 Rationality 
-   1.3 K-stability   
+   * Geometry inspired by balanced line bundles.
+   * Rationality 
+   * K-stability   
+
 2. Anti-nef abundance. 
+
 3. Problems in WCI.
+
 4. Generalized BG inequality. 
+
 5. Noether inequality.  
+
 6. Foliations 
+
 7. Hoschild homology
+
 8. Birational geometry
 
 # My Own Theory
