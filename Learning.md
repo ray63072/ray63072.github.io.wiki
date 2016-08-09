@@ -6,6 +6,9 @@ This is a diary of my learning process. I have few goals aside from mathematics:
 
 # Cryptology
 
+Computer:
+* 1 byte=8 bits
+
 Computation speed: 
 * A year: 3*10^7 sec
 * Number of Electrons in universe: 10^90
@@ -25,7 +28,7 @@ Key space:
 
 
 ## Applied Cryptanalysis: Breaking Ciphers in the Real World (M. Stamp\ R. Low)
-1. Classic Ciphers: Statistical\frequency attack (to substitution and Vigenere ciphers), Index of Coincidence, and birthday attacks (to discrete logs). 
+1. Classic Ciphers: Statistical\frequency attack of Babbage and Kasiski (to substitution and Vigenere ciphers), Friedman's Index of Coincidence, and birthday attacks (to discrete logs). 
 2. German Enigma: Analyse the key space
 
 ## Introdution to Cryptography with Coding Theory (2nd Ed. W. Trappe\ L. Washington)
@@ -33,6 +36,21 @@ Key space:
    * Public key methods are used only for small amounts of data due to computational cost. 
    * DES: IBM, 1975, Block/Key=64/56 bits, 2^56~7.2*10^16 
    * AES: Originally named Rijndael, 1998, Block/Key=128/128,192,256 bits
+
+2. Classical Cryptosystems (Chapter 2)
+  * Shift: Caeser  
+  * Block: Vigenere, Hill; Statistical\frequency attack of Babbage and Kasiski
+  * Substitution: Utilize the linguistic structure and frequency count, Sherlock Holmes
+  * Playfair and ADFGX: WWI, British and Germans, 1854 by Charles Wheatstone
+Claude Shannon, 1949: Diffusion and confusion are important in crypto to hinder statistical analysis.
+  * Diffusion: Change a character of the plaintext should change several of the ciphertext. 
+  * Confusion: Tke key does not relate in a simply way to the ciphertext.
+
+## Pseudo-random generator 
+  * One-way function: DES, SHA (Secure Hash Algorithm, for Open SSL)
+  * Number theory: BBS (Blum-Blum-Shub, i.e. quadratic residue generatormou)
+
+
 
 # Cryptology in Taiwan
 [陳君明](http://www.math.ntu.edu.tw/people/bio.php?PID=67), NTU: 密碼學
