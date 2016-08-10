@@ -23,7 +23,7 @@ Key space:
 * Primes: 4*10^97 primes less than 10^100
 * Simple substitution: 26!~4*10^26
 * DES: 2^56~7.2*10^16
-* AES: 2^256~
+* AES: 2^256~     , GF(2^8)=Z_2[X]/(X^8+X^4+X^3+X+1)
 
 
 
