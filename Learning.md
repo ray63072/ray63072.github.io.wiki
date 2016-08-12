@@ -46,6 +46,27 @@ Claude Shannon, 1949: Diffusion and confusion are important in crypto to hinder 
   * Diffusion: Change a character of the plaintext should change several of the ciphertext. 
   * Confusion: Tke key does not relate in a simply way to the ciphertext.
 
+3. Number Theory (Chapter 3)
+  * Chinese reminder theorem
+  * Fermat Little Theorem, Euler's Theorem
+  * Legengre symbol => Jacobi symbol => Hilbert symbol
+
+4. DES (Chapter 4)
+  * DES: IBM, 1975, Block/Key=64/56 bits, 2^56~7.2*10^16 
+  * Differential cryptanalysis: for 3 rounds and 4 rounds
+  * Modes of operations: ECB, CBC, CFB (errors propagate), OFB (easy to garble), CTR
+  * Attack: Distributive computation (parallel computing!, 1997-1998), custom architecture, , programmable logic arrays(?)
+  * Double DES: 2^57 (not 2^112) via Meet-in-the-middle Attacks
+  * Triple DES: 2^112 
+  * DESX: Rivest.
+
+## Password Security
+  * One-way function: dictionary attack, salt
+  * Unix: 8 password => (*7 ASCII) 56 bits DES key => 25 rounds DES (Belief: This is one-way!)
+
+5. AES (Chapter 5)
+  * AES: Rijndael, 1998, Block/Key=128/128,192,256 bits, (deploy on 2000)
+
 ## Pseudo-random generator 
   * One-way function: DES, SHA (Secure Hash Algorithm, for Open SSL)
   * Number theory: BBS (Blum-Blum-Shub, i.e. quadratic residue generatormou)
