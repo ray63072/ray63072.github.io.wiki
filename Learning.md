@@ -52,7 +52,7 @@ Claude Shannon, 1949: Diffusion and confusion are important in crypto to hinder 
   * Legengre symbol => Jacobi symbol => Hilbert symbol
 
 4. DES (Chapter 4)
-  * DES: IBM, 1975, Block/Key=64/56 bits, 2^56~7.2*10^16 
+  * DES: Horst Feistel, IBM, 1975, Block/Key=64/56 bits, 2^56~7.2*10^16 
   * Differential cryptanalysis: for 3 rounds and 4 rounds
   * Modes of operations: ECB, CBC, CFB (errors propagate), OFB (easy to garble), CTR
   * Attack: Distributive computation (parallel computing!, 1997-1998), custom architecture, , programmable logic arrays(?)
