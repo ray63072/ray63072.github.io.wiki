@@ -56,8 +56,8 @@ Claude Shannon, 1949: Diffusion and confusion are important in crypto to hinder 
   * Differential cryptanalysis: for 3 rounds and 4 rounds
   * Modes of operations: ECB, CBC, CFB (errors propagate), OFB (easy to garble), CTR
   * Attack: Distributive computation (parallel computing!, 1997-1998), custom architecture, , programmable logic arrays(?)
-  * Double DES: 2^57 (not 2^112) via Meet-in-the-middle Attacks
-  * Triple DES: 2^112 
+  * Double DES: key=2^57 (not 2^112) via Meet-in-the-middle Attacks
+  * Triple DES: key=2^112 (This still exists!)
   * DESX: Rivest.
 
 ## Password Security
