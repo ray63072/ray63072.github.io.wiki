@@ -33,7 +33,8 @@ In the third category, I would like to expand my knowledge and ability to handle
 
 I am interested in applied math involving, but not limit to, algebraic geometry. For examples, cryptography (or just cryptanalysis), optimization problem, etc. Maybe relate to data science and fintech.
 
- 
+##
+Career path to Data Mining and FinTech:
 
 
 
