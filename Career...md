@@ -31,7 +31,9 @@ Inspired by Qi Zhang and Hajime Kaji, I would like to develop my own research di
 
 In the third category, I would like to expand my knowledge and ability to handle problems inspired and generated  from real life, especially those from industry. This will take a long time and should be focused after settle down. 
 
-I am interested in applied math involving, but not limit to, algebraic geometry. For examples, cryptography (or just cryptanalysis), optimization problem, etc. Maybe relate to data science. 
+I am interested in applied math involving, but not limit to, algebraic geometry. For examples, cryptography (or just cryptanalysis), optimization problem, etc. Maybe relate to data science and fintech.
+
+ 
 
 
 
